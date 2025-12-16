@@ -41,7 +41,7 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyAbZO3sOpEcDUNGZ8ZCMiKRJRH-fv4ILUM',
+    apiKey: '',
     appId: '1:373062513057:web:a0435a11aba89a83da9be0',
     messagingSenderId: '373062513057',
     projectId: 'solana-bdff5',
@@ -51,7 +51,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyDVznysFnp4ASEefAcPYRYEysSpcb7bmo4',
+    apiKey: '',
     appId: '1:373062513057:android:fd87aa5de98e1b49da9be0',
     messagingSenderId: '373062513057',
     projectId: 'solana-bdff5',
@@ -59,7 +59,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyDAxrO1NWL4QZZZNVdw4OrvM1AOOqLX4Sg',
+    apiKey: '',
     appId: '1:373062513057:ios:88f48665993689dfda9be0',
     messagingSenderId: '373062513057',
     projectId: 'solana-bdff5',
@@ -68,7 +68,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyDAxrO1NWL4QZZZNVdw4OrvM1AOOqLX4Sg',
+    apiKey: '',
     appId: '1:373062513057:ios:88f48665993689dfda9be0',
     messagingSenderId: '373062513057',
     projectId: 'solana-bdff5',
@@ -77,7 +77,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyAbZO3sOpEcDUNGZ8ZCMiKRJRH-fv4ILUM',
+    apiKey: '',
     appId: '1:373062513057:web:ca7bcea2c4a754f7da9be0',
     messagingSenderId: '373062513057',
     projectId: 'solana-bdff5',
